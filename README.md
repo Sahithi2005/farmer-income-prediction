@@ -21,3 +21,6 @@ python -m farmer_income.cli --demo                       # synthetic data
 python -m farmer_income.cli --csv data/farmers.csv       # your data; needs the columns in farmer_income/data.py (SCHEMA)
 python -m unittest discover -s tests -v
 ```
+
+## Dataset
+Source, size and download steps: [`data/README.md`](data/README.md).
